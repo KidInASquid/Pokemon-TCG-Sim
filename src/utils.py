@@ -3,10 +3,6 @@ def shuffle_deck(deck):
     random.shuffle(deck)
     return deck
 
-def draw_card(deck):
-    if deck:
-        return deck.pop()
-    return None
 
 def display_game_status(players):
     for player in players:
